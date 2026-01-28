@@ -84,3 +84,17 @@ section {
 .about-section figure {
     min-width: 40%;
 }
+
+footer {
+    display: flex;
+    min-height: 10vh;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p {
+    font-weight: 400;
+    text-decoration: underline;
+    color: white;
+
+}
